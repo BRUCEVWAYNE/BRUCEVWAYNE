@@ -12,6 +12,6 @@
 
 | info ! | |
 | :---: | :---: |
-| blahblahblablahblah<br><br>• blahblahblah<br>• blahblah |<img width="327" height="652" alt="image-3" src="https://github.com/user-attachments/assets/93bf4893-0b05-4c37-9330-f05b01454895" /> |
+| i have trust issues. don't take it personally, it's me, not you!<br><br>• blahblahblah<br>• blahblah |<img width="400" height="796" alt="image-4" src="https://github.com/user-attachments/assets/e0020762-5db8-4a68-bafc-e04ccb51e609" /> |
 
 </div>
