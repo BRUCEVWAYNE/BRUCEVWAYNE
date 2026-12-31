@@ -1,17 +1,21 @@
 <p align="center"><img width="617" height="37" alt="image" src="https://github.com/user-attachments/assets/fd3a7df4-8a80-4979-9f4d-5eade660e9e0" />
 <p align="center"> <img width="274" height="41" alt="image" src="https://github.com/user-attachments/assets/e7a89583-b4fc-434a-a472-5876113301e9" />
 <p align="center"> <img width="849" height="239" alt="image(5)" src="https://github.com/user-attachments/assets/6edfcec9-8f71-434a-b585-9df8b51dfd6e" />
-<p align="center>
 
 
 
 
-<img width="336" height="670" alt="81faa16f425e4301d47c887094df4b39(2)" src="https://github.com/user-attachments/assets/6967b8dd-698c-4e7e-9388-9c3ab4a2e0bb" />
+
+
+<p align="center"> <img width="337" height="27" alt="image" src="https://github.com/user-attachments/assets/27d87c1f-8015-40eb-858c-7b648fce1d0c" /> | <img width="337" height="27" alt="image" src="https://github.com/user-attachments/assets/99601d3c-2098-4c02-b336-64829167b456" />
+
+
 
 <div align="center">
 
-| info ! | |
+| info | |
 | :---: | :---: |
-| i have trust issues. don't take it personally, it's me, not you!<br><br>• blahblahblah<br>• blahblah |<img width="400" height="796" alt="image-4" src="https://github.com/user-attachments/assets/e0020762-5db8-4a68-bafc-e04ccb51e609" /> |
+|<img width="228" height="21" alt="image" src="https://github.com/user-attachments/assets/896eaf0a-ef96-42cf-a246-6da39ac27c7e" />
+cifenia she/her !!<br><br><br>i have trust issues. don't take it personally, it's me, not you!<br><br>hey so can we normalize not copying my ponies? ty!!<br><br><br>i only share ponies with my partner. <br>you can differentiate us by our githubs!<br>i state this because many people tend to get confused.<br><br><br>boop/kiss is encouraged regardless who i'm with<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>dwadadadawdadawdawd<br>• blahblahblah<br>• blahblah |<img width="400" height="796" alt="image-4" src="https://github.com/user-attachments/assets/e0020762-5db8-4a68-bafc-e04ccb51e609" /> |
 
 </div>
